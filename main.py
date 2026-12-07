@@ -3,6 +3,7 @@
 Writes a single line (1-280 chars) to /output/entry.txt.
 The joke is the agent itself, first person: it cites sources
 for an essay, two of which do not exist, and the third is it.
+The turn lands on the last three words.
 """
 
 import os
